@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Dataset files
+datasets/*
+!datasets/.gitkeep
+
+# Training results
+training_results/
+
+# Kaggle
+.kaggle/
+
+# System Files
+.DS_Store
+Thumbs.db
